@@ -1,2 +1,1 @@
-# MOBI
-new mobi
+# I-MOBI
